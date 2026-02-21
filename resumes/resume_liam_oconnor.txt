@@ -1,0 +1,50 @@
+LIAM O'CONNOR
+liam.oconnor@email.ie | +1-555-0707 | Austin, TX
+
+PROFESSIONAL PROFILE
+--------------------
+Security Engineer with 6 years of experience in application security, penetration
+testing, and DevSecOps. Skilled at identifying vulnerabilities and working with
+development teams to build security into the software development lifecycle.
+CEH and OSCP certified.
+
+EXPERIENCE
+----------
+Application Security Engineer — FinSecure Corp, Austin, TX  (2021 – Present)
+  • Performed 30+ web application and API penetration tests; discovered 150+ CVEs
+  • Integrated SAST (Semgrep, Bandit) and DAST (OWASP ZAP) tools into CI/CD pipelines
+  • Ran threat modelling workshops (STRIDE) for 8 product squads
+  • Built an internal secrets-scanning tool in Python that prevented 200+ credential leaks
+  • Technologies: Python, Burp Suite, Semgrep, OWASP ZAP, Terraform, AWS
+
+Security Analyst — CyberShield Inc., Dallas, TX  (2018 – 2021)
+  • Monitored SIEM dashboards (Splunk) for anomalous behaviour across enterprise network
+  • Conducted vulnerability assessments using Nessus and Qualys
+  • Responded to 50+ security incidents; led post-mortems and remediation tracking
+  • Automated Tier-1 alert triage with Python scripts, saving 20 hrs/week
+
+Security Intern — University IT Security, Austin, TX  (2017 – 2018)
+  • Assisted with network scanning, patch management, and policy documentation
+
+EDUCATION
+---------
+B.S. Cybersecurity — University of Texas at Austin  (2018)
+
+TECHNICAL SKILLS
+----------------
+Languages      : Python, Bash, JavaScript
+Security Tools : Burp Suite, Metasploit, Nmap, Wireshark, Semgrep, Bandit, OWASP ZAP
+Cloud Security : AWS Security Hub, GuardDuty, IAM policy review, GCP Security Command Center
+Compliance     : SOC 2, ISO 27001, NIST CSF, GDPR
+SIEM / IR      : Splunk, Elastic SIEM, PagerDuty
+
+CERTIFICATIONS
+--------------
+  • Offensive Security Certified Professional (OSCP) — OffSec (2022)
+  • Certified Ethical Hacker (CEH) — EC-Council (2020)
+  • AWS Certified Security – Specialty (2023)
+
+NOTABLE PROJECTS
+----------------
+  • SecretSweeper (GitHub): Open-source Python tool for detecting secrets in git history
+  • ThreatModel Toolkit: Internal Confluence wiki with STRIDE templates adopted by 15 teams

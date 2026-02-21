@@ -1,0 +1,46 @@
+AISHA WILLIAMS
+aisha.w@careermail.com | +1-555-0808 | Atlanta, GA
+LinkedIn: linkedin.com/in/aishawilliams
+
+SUMMARY
+-------
+Product Manager with 5 years of experience launching B2B SaaS products from 0 to 1
+and scaling them to millions of users. Data-driven decision maker with strong
+technical background (CS degree). Experienced working in cross-functional teams
+with engineers, designers, and stakeholders across time zones.
+
+EXPERIENCE
+----------
+Senior Product Manager — SaaS Ventures, Atlanta, GA  (2021 – Present)
+  • Owned the roadmap for a workflow-automation product with $8M ARR
+  • Launched 3 major features (API integrations, team permissions, audit logs)
+    that drove a 25% increase in enterprise contract value
+  • Ran quarterly OKR planning and monthly discovery sprints with 2 engineering squads
+  • Reduced churn by 18% by identifying and prioritising pain points via customer interviews
+  • Tools: Jira, Mixpanel, Figma, Notion, SQL (Redshift), Amplitude
+
+Product Manager — EdTech Platform, Atlanta, GA  (2019 – 2021)
+  • Managed end-to-end delivery of a live-tutoring feature serving 80K students
+  • Wrote detailed PRDs, user stories, and acceptance criteria for 15 sprints
+  • A/B tested onboarding flow improvements, increasing 7-day retention from 34% to 51%
+  • Tools: Linear, Amplitude, Hotjar, Figma, Slack
+
+Associate Product Manager — Fintech Startup, Atlanta, GA  (2018 – 2019)
+  • Supported senior PMs with competitive research, user interviews, and sprint reviews
+  • Created dashboard for tracking key product metrics (Python, SQL, Metabase)
+
+EDUCATION
+---------
+B.S. Computer Science — Georgia Institute of Technology  (2018)
+
+SKILLS
+------
+Product       : Roadmapping, PRDs, OKRs, A/B testing, user interviews, usability testing
+Analytics     : SQL, Mixpanel, Amplitude, Looker, Google Analytics
+Technical     : Python (data analysis), REST API design understanding, Agile/Scrum
+Tools         : Jira, Linear, Notion, Figma, Confluence, Slack
+
+CERTIFICATIONS
+--------------
+  • Certified Scrum Product Owner (CSPO) — Scrum Alliance (2021)
+  • Google Analytics Individual Qualification (2020)

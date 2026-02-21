@@ -1,0 +1,11 @@
+# Core LLM SDK
+anthropic>=0.40.0
+
+# PDF reading
+pypdf>=4.0.0
+
+# DOCX reading/writing
+python-docx>=1.1.0
+
+# Sample data generator (creates DOCX & PDF sample resumes)
+reportlab>=4.0.0

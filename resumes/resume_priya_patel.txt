@@ -1,0 +1,48 @@
+PRIYA PATEL
+priya.patel@gmail.com | +1-555-0404 | Chicago, IL
+LinkedIn: linkedin.com/in/priyapatel
+
+OBJECTIVE
+---------
+Results-driven Data Engineer with 4 years of experience designing and maintaining
+large-scale data infrastructure. Expertise in building reliable data pipelines,
+warehouse solutions, and real-time streaming systems. Seeking a senior role to
+architect modern data platforms.
+
+PROFESSIONAL EXPERIENCE
+-----------------------
+Data Engineer II — RetailGiant Corp, Chicago, IL  (2022 – Present)
+  • Designed and maintained Apache Airflow DAGs orchestrating 200+ daily data workflows
+  • Built Spark-based transformation pipelines processing 10TB of clickstream data per day
+  • Migrated legacy ETL scripts to dbt models on Snowflake, reducing run time by 55%
+  • Implemented data quality checks with Great Expectations, catching 98% of anomalies
+  • Technologies: Python, Apache Spark, Airflow, dbt, Snowflake, Kafka, AWS
+
+Data Engineer I — Analytics Co., Chicago, IL  (2020 – 2022)
+  • Developed Python ingestion pipelines pulling data from 20+ REST APIs into Redshift
+  • Maintained Kafka consumer groups for real-time event streaming (1M events/hour)
+  • Created internal dashboards using Metabase, reducing ad-hoc SQL requests by 40%
+  • Technologies: Python, AWS Glue, Redshift, Kafka, PostgreSQL, Metabase
+
+Data Analyst Intern — Market Research Firm, Chicago, IL  (2019 – 2020)
+  • Conducted exploratory data analysis using pandas, NumPy, and Matplotlib
+  • Built Excel/Power BI dashboards for weekly executive reporting
+
+EDUCATION
+---------
+B.S. Statistics — University of Illinois at Chicago  (2020)
+Relevant Coursework: Database Systems, Distributed Computing, Machine Learning
+
+TECHNICAL SKILLS
+----------------
+Languages      : Python, SQL, Bash, Scala
+Big Data       : Apache Spark, Kafka, Hadoop, Flink
+Orchestration  : Apache Airflow, Prefect, dbt
+Cloud          : AWS (S3, Glue, Redshift, EMR), GCP (BigQuery, Dataflow)
+Databases      : Snowflake, PostgreSQL, MongoDB, Cassandra
+Visualization  : Tableau, Metabase, Power BI
+
+CERTIFICATIONS
+--------------
+  • Databricks Certified Associate Developer for Apache Spark (2023)
+  • dbt Analytics Engineer Certification (2022)

@@ -1,0 +1,49 @@
+MARCUS CHEN
+m.chen@techmail.com | +1-555-0505 | Boston, MA
+GitHub: github.com/marcuschen | Portfolio: marcuschen.io
+
+SUMMARY
+-------
+DevOps / Platform Engineer with 7 years of experience building and operating
+cloud-native infrastructure at scale. Deep expertise in Kubernetes, Terraform, and
+CI/CD pipeline design. Committed to SRE principles: observability, reliability, and
+blameless post-mortems.
+
+EXPERIENCE
+----------
+Senior Platform Engineer — HealthTech Inc., Boston, MA  (2020 – Present)
+  • Managed a 200-node Kubernetes cluster (EKS) serving 3M daily API requests
+  • Reduced infrastructure costs by 35% through spot-instance strategies and right-sizing
+  • Built Terraform modules standardizing VPC, IAM, and EKS provisioning across 6 teams
+  • Established centralized observability stack (Prometheus, Grafana, Loki, Jaeger)
+  • Decreased mean time to recovery (MTTR) from 45 min to 8 min via runbook automation
+  • Technologies: Kubernetes, Terraform, AWS, Helm, ArgoCD, Python, Go
+
+DevOps Engineer — SaaS Platform Co., Boston, MA  (2017 – 2020)
+  • Designed GitLab CI/CD pipelines reducing release cycles from weekly to multiple/day
+  • Containerised 40+ services from bare-metal to Docker; improved resource utilisation 50%
+  • Implemented Vault for secrets management and eliminated hard-coded credentials
+  • Technologies: Docker, Kubernetes, GitLab CI, Ansible, Vault, Python
+
+Systems Administrator — University IT Dept., Boston, MA  (2015 – 2017)
+  • Managed Linux servers (RHEL, Ubuntu) for 5,000+ faculty and student users
+  • Automated server provisioning with Ansible playbooks, saving 10 hrs/week
+
+EDUCATION
+---------
+B.S. Computer Engineering — Boston University  (2015)
+
+SKILLS
+------
+Cloud          : AWS (EKS, EC2, S3, RDS, Lambda, IAM), GCP, Azure
+Container/Orch : Kubernetes (CKA certified), Docker, Helm, ArgoCD, Istio
+IaC            : Terraform, Ansible, Pulumi
+CI/CD          : GitHub Actions, GitLab CI, Jenkins, CircleCI
+Observability  : Prometheus, Grafana, Loki, Jaeger, Datadog, PagerDuty
+Languages      : Python, Go, Bash
+
+CERTIFICATIONS
+--------------
+  • Certified Kubernetes Administrator (CKA) — CNCF (2022)
+  • AWS Certified DevOps Engineer – Professional (2021)
+  • HashiCorp Certified Terraform Associate (2020)

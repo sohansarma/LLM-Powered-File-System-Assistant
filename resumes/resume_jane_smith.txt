@@ -1,0 +1,46 @@
+JANE SMITH
+jane.smith@protonmail.com | +1-555-0202 | github.com/janesmith
+New York, NY
+
+PROFESSIONAL SUMMARY
+--------------------
+Machine Learning Engineer with 6 years of experience developing and deploying NLP and
+computer-vision models in production. Strong background in Python, PyTorch, and
+cloud-based ML infrastructure. Experienced in end-to-end model lifecycle management.
+
+WORK EXPERIENCE
+---------------
+Machine Learning Engineer — AI Innovations, New York, NY  (2021 – Present)
+  • Designed a transformer-based text classification system achieving 94% accuracy
+    on customer support ticket routing (reduced manual triage by 60%)
+  • Built and maintained MLflow experiment tracking and model registry
+  • Served models via FastAPI endpoints; scaled with Kubernetes autoscaling
+  • Technologies: Python, PyTorch, HuggingFace Transformers, MLflow, AWS SageMaker
+
+Data Scientist — FinTech Solutions, New York, NY  (2018 – 2021)
+  • Developed fraud detection models (XGBoost, LightGBM) with AUC-ROC of 0.97
+  • Automated feature engineering pipelines using pandas, Dask, and Apache Airflow
+  • Collaborated with product teams to translate business problems into ML solutions
+  • Technologies: Python, scikit-learn, XGBoost, Airflow, Snowflake, Tableau
+
+Research Assistant — Columbia University, New York, NY  (2016 – 2018)
+  • Published two papers on NLP-based sentiment analysis in IEEE conference proceedings
+  • Implemented deep learning experiments using TensorFlow and Keras
+
+EDUCATION
+---------
+M.S. Data Science — Columbia University, New York, NY  (2018)
+B.S. Mathematics — NYU Courant Institute  (2016)
+
+TECHNICAL SKILLS
+----------------
+Languages     : Python, R, SQL
+ML / DL       : PyTorch, TensorFlow, scikit-learn, HuggingFace, OpenCV
+Data Eng.     : Apache Airflow, Spark, Dask, Kafka
+Cloud & MLOps : AWS SageMaker, GCP Vertex AI, MLflow, Docker, Kubernetes
+Databases     : PostgreSQL, BigQuery, Redshift
+
+PUBLICATIONS
+------------
+  • "Sentiment Analysis in Financial News Using BERT" — IEEE ICMLA 2018
+  • "Multi-label Text Classification with Attention Mechanisms" — ACL Workshop 2019

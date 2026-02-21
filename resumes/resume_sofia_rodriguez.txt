@@ -1,0 +1,45 @@
+SOFIA RODRIGUEZ
+sofia.r@designemail.com | +1-555-0606 | Los Angeles, CA
+Portfolio: sofiar.design | Dribbble: dribbble.com/sofiar
+
+ABOUT ME
+--------
+UI/UX Designer and Front-End Developer with 5 years of creating intuitive,
+accessible digital experiences. Fluent in both design tools and code — I bridge
+the gap between product design and engineering. Passionate about user research,
+design systems, and inclusive design.
+
+EXPERIENCE
+----------
+Senior UI/UX Designer — CreativeStudio, Los Angeles, CA  (2021 – Present)
+  • Led redesign of the company's flagship SaaS product, improving NPS from 32 to 61
+  • Built and documented a comprehensive design system (60+ components) in Figma
+  • Conducted user research sessions (interviews, usability tests) with 200+ participants
+  • Collaborated with React developers to implement pixel-perfect components
+  • Tools: Figma, React, TypeScript, Storybook, Zeroheight
+
+UI Developer — Digital Products Agency, Los Angeles, CA  (2019 – 2021)
+  • Translated Figma designs into responsive React components for 10+ client projects
+  • Implemented WCAG 2.1 AA accessibility standards across all deliverables
+  • Created interactive prototypes and conducted A/B tests to validate design decisions
+  • Tools: React, JavaScript, SCSS, Figma, Hotjar, Google Analytics
+
+Junior Web Designer — Freelance  (2018 – 2019)
+  • Designed and developed websites for small businesses using HTML, CSS, and WordPress
+
+EDUCATION
+---------
+B.F.A. Interaction Design — ArtCenter College of Design, Pasadena, CA  (2018)
+
+SKILLS
+------
+Design        : Figma, Adobe XD, Illustrator, Photoshop, Principle, Lottie
+Front-End     : React, TypeScript, HTML5, CSS3, SCSS, Tailwind, Storybook
+Research      : User interviews, usability testing, card sorting, A/B testing
+Accessibility : WCAG 2.1, ARIA, screen reader testing
+Other         : Git, Jira, Notion, Linear
+
+AWARDS & RECOGNITION
+--------------------
+  • Awwwards Site of the Day — Personal portfolio (2022)
+  • Webby Award Honoree — Best UX, HealthApp project (2023)

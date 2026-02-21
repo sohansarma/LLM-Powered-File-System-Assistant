@@ -1,0 +1,47 @@
+ALEX JOHNSON
+alex.johnson@outlook.com | +1-555-0303 | Seattle, WA
+Portfolio: alexjohnson.dev | GitHub: github.com/alexj
+
+PROFILE
+-------
+Full-Stack Developer with 5 years of experience building modern web applications.
+Comfortable across the entire stack — from React frontends to Node.js/Python backends
+and PostgreSQL databases. Strong advocate for test-driven development and CI/CD best
+practices.
+
+EXPERIENCE
+----------
+Full-Stack Engineer — CloudBase Technologies, Seattle, WA  (2021 – Present)
+  • Architected a multi-tenant SaaS platform serving 500+ enterprise clients
+  • Built responsive React dashboards with real-time data via WebSockets
+  • Developed Python (FastAPI) microservices deployed on AWS ECS
+  • Achieved 99.9% uptime by implementing circuit breakers and retry logic
+  • Technologies: React, TypeScript, Python, FastAPI, PostgreSQL, AWS, Terraform
+
+Software Developer — E-Commerce Startup, Portland, OR  (2019 – 2021)
+  • Developed and maintained a Django e-commerce platform handling $2M/year GMV
+  • Integrated payment gateways (Stripe, PayPal) and shipping APIs
+  • Improved page load time by 50% via CDN, lazy loading, and caching strategies
+  • Technologies: Django, Python, JavaScript, MySQL, Celery, Redis
+
+Junior Web Developer — Digital Agency XYZ, Seattle, WA  (2018 – 2019)
+  • Built client websites using WordPress, HTML/CSS, and JavaScript
+  • Implemented SEO improvements that increased organic traffic by 35%
+
+EDUCATION
+---------
+B.S. Information Systems — University of Washington  (2018)
+
+SKILLS
+------
+Frontend    : React, TypeScript, Next.js, HTML5, CSS3, Tailwind
+Backend     : Python, Node.js, FastAPI, Django, Express
+Databases   : PostgreSQL, MySQL, Redis, Elasticsearch
+DevOps      : AWS, Docker, Kubernetes, GitHub Actions, Terraform
+Testing     : pytest, Jest, Cypress (TDD & BDD)
+
+NOTABLE PROJECTS
+----------------
+  • TaskFlow SaaS: Project management tool built with React + FastAPI, 3K active users
+  • PriceTracker Bot: Python web scraper and price-alert system with Telegram integration
+  • DevBlog: Personal technical blog built with Next.js and MDX (500+ monthly readers)

@@ -1,0 +1,49 @@
+JOHN DOE
+Email: john.doe@email.com | Phone: +1-555-0101 | LinkedIn: linkedin.com/in/johndoe
+Location: San Francisco, CA
+
+SUMMARY
+-------
+Senior Software Engineer with 8 years of experience building scalable backend systems
+and data pipelines. Proficient in Python, Go, and distributed systems design. Passionate
+about clean code, performance optimization, and mentoring junior engineers.
+
+EXPERIENCE
+----------
+Senior Software Engineer — TechCorp Inc., San Francisco, CA  (2020 – Present)
+  • Led design and implementation of a Python-based ETL pipeline processing 5M records/day
+  • Reduced API latency by 40% through query optimization and Redis caching
+  • Mentored a team of 4 junior engineers; conducted weekly code reviews
+  • Technologies: Python, Go, PostgreSQL, Redis, Kubernetes, AWS
+
+Software Engineer — DataStream LLC, Austin, TX  (2017 – 2020)
+  • Built REST APIs in Python (FastAPI / Flask) serving 200K daily active users
+  • Implemented machine learning feature pipelines using scikit-learn and pandas
+  • Migrated monolithic services to microservices, improving deployment frequency by 3×
+  • Technologies: Python, FastAPI, Docker, PostgreSQL, RabbitMQ
+
+Junior Developer — Startup Hub, Austin, TX  (2015 – 2017)
+  • Developed web scraping tools in Python to aggregate market data
+  • Maintained internal Django dashboards for sales reporting
+
+EDUCATION
+---------
+B.S. Computer Science — University of Texas at Austin  (2015)
+
+SKILLS
+------
+Languages   : Python, Go, SQL, Bash
+Frameworks  : FastAPI, Flask, Django, SQLAlchemy
+Data & ML   : pandas, scikit-learn, NumPy, Spark
+DevOps      : Docker, Kubernetes, Terraform, GitHub Actions, AWS (EC2, S3, Lambda)
+Databases   : PostgreSQL, MySQL, Redis, MongoDB
+
+CERTIFICATIONS
+--------------
+  • AWS Certified Solutions Architect – Associate (2022)
+  • Google Professional Data Engineer (2021)
+
+PROJECTS
+--------
+  • OpenResume (GitHub): Open-source resume parser written in Python with 1.2K stars
+  • StreamAggregator: Real-time event aggregation service using Kafka and Go
